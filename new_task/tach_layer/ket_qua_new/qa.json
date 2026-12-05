@@ -1,0 +1,366 @@
+{
+ "eye_style": "dataset_cut",
+ "n_ok": 20,
+ "models": {
+  "0001": {
+   "rig": "basegirl",
+   "ok": true,
+   "cmo3": true,
+   "moc3": true,
+   "model3_json": true,
+   "textures": true,
+   "preview_non_blank": true,
+   "eye_dataset_cut": {
+    "scale": 1.07,
+    "target": 1.14,
+    "cover": {
+     "sclera": 1.0,
+     "iris": 0.9951,
+     "lash": 0.9397
+    }
+   }
+  },
+  "0002": {
+   "rig": "baseboy",
+   "ok": true,
+   "cmo3": true,
+   "moc3": true,
+   "model3_json": true,
+   "textures": true,
+   "preview_non_blank": true,
+   "eye_dataset_cut": {
+    "scale": 1.13,
+    "target": 1.13,
+    "cover": {
+     "sclera": 1.0,
+     "iris": 1.0,
+     "lash": 0.936
+    }
+   }
+  },
+  "0003": {
+   "rig": "basegirl",
+   "ok": true,
+   "cmo3": true,
+   "moc3": true,
+   "model3_json": true,
+   "textures": true,
+   "preview_non_blank": true,
+   "eye_dataset_cut": {
+    "scale": 0.84,
+    "target": 1.02,
+    "cover": {
+     "sclera": 1.0,
+     "iris": 0.9852,
+     "lash": 0.9405
+    }
+   }
+  },
+  "0004": {
+   "rig": "basegirl",
+   "ok": true,
+   "cmo3": true,
+   "moc3": true,
+   "model3_json": true,
+   "textures": true,
+   "preview_non_blank": true,
+   "eye_dataset_cut": {
+    "scale": 0.94,
+    "target": 1.1,
+    "cover": {
+     "sclera": 1.0,
+     "iris": 1.0,
+     "lash": 0.9303
+    }
+   }
+  },
+  "0005": {
+   "rig": "basegirl",
+   "ok": true,
+   "cmo3": true,
+   "moc3": true,
+   "model3_json": true,
+   "textures": true,
+   "preview_non_blank": true,
+   "eye_dataset_cut": {
+    "scale": 1.1,
+    "target": 1.1,
+    "cover": {
+     "sclera": 1.0,
+     "iris": 1.0,
+     "lash": 0.9412
+    }
+   }
+  },
+  "0006": {
+   "rig": "baseboy",
+   "ok": true,
+   "cmo3": true,
+   "moc3": true,
+   "model3_json": true,
+   "textures": true,
+   "preview_non_blank": true,
+   "eye_dataset_cut": {
+    "scale": 1.07,
+    "target": 1.1,
+    "cover": {
+     "sclera": 1.0,
+     "iris": 0.9757,
+     "lash": 0.9369
+    }
+   }
+  },
+  "0007": {
+   "rig": "baseboy",
+   "ok": true,
+   "cmo3": true,
+   "moc3": true,
+   "model3_json": true,
+   "textures": true,
+   "preview_non_blank": true,
+   "eye_dataset_cut": {
+    "scale": 1.07,
+    "target": 1.07,
+    "cover": {
+     "sclera": 1.0,
+     "iris": 1.0,
+     "lash": 0.9385
+    }
+   }
+  },
+  "0008": {
+   "rig": "baseboy",
+   "ok": true,
+   "cmo3": true,
+   "moc3": true,
+   "model3_json": true,
+   "textures": true,
+   "preview_non_blank": true,
+   "eye_dataset_cut": {
+    "scale": 1.1,
+    "target": 1.1,
+    "cover": {
+     "sclera": 1.0,
+     "iris": 1.0,
+     "lash": 0.9506
+    }
+   }
+  },
+  "0009": {
+   "rig": "basegirl",
+   "ok": true,
+   "cmo3": true,
+   "moc3": true,
+   "model3_json": true,
+   "textures": true,
+   "preview_non_blank": true,
+   "eye_dataset_cut": {
+    "scale": 0.96,
+    "target": 1.13,
+    "cover": {
+     "sclera": 1.0,
+     "iris": 0.9861,
+     "lash": 0.9304
+    }
+   }
+  },
+  "0010": {
+   "rig": "basegirl",
+   "ok": true,
+   "cmo3": true,
+   "moc3": true,
+   "model3_json": true,
+   "textures": true,
+   "preview_non_blank": true,
+   "eye_dataset_cut": {
+    "scale": 0.98,
+    "target": 1.07,
+    "cover": {
+     "sclera": 1.0,
+     "iris": 0.9994,
+     "lash": 0.9366
+    }
+   }
+  },
+  "0011": {
+   "rig": "baseboy",
+   "ok": true,
+   "cmo3": true,
+   "moc3": true,
+   "model3_json": true,
+   "textures": true,
+   "preview_non_blank": true,
+   "eye_dataset_cut": {
+    "scale": 1.06,
+    "target": 1.06,
+    "cover": {
+     "sclera": 1.0,
+     "iris": 1.0,
+     "lash": 0.9426
+    }
+   }
+  },
+  "0012": {
+   "rig": "baseboy",
+   "ok": true,
+   "cmo3": true,
+   "moc3": true,
+   "model3_json": true,
+   "textures": true,
+   "preview_non_blank": true,
+   "eye_dataset_cut": {
+    "scale": 1.15,
+    "target": 1.15,
+    "cover": {
+     "sclera": 1.0,
+     "iris": 1.0,
+     "lash": 0.9312
+    }
+   }
+  },
+  "0013": {
+   "rig": "basegirl",
+   "ok": true,
+   "cmo3": true,
+   "moc3": true,
+   "model3_json": true,
+   "textures": true,
+   "preview_non_blank": true,
+   "eye_dataset_cut": {
+    "scale": 1.07,
+    "target": 1.07,
+    "cover": {
+     "sclera": 1.0,
+     "iris": 0.9997,
+     "lash": 0.9334
+    }
+   }
+  },
+  "0014": {
+   "rig": "basegirl",
+   "ok": true,
+   "cmo3": true,
+   "moc3": true,
+   "model3_json": true,
+   "textures": true,
+   "preview_non_blank": true,
+   "eye_dataset_cut": {
+    "scale": 1.05,
+    "target": 1.16,
+    "cover": {
+     "sclera": 1.0,
+     "iris": 0.975,
+     "lash": 0.931
+    }
+   }
+  },
+  "0015": {
+   "rig": "baseboy",
+   "ok": true,
+   "cmo3": true,
+   "moc3": true,
+   "model3_json": true,
+   "textures": true,
+   "preview_non_blank": true,
+   "eye_dataset_cut": {
+    "scale": 0.96,
+    "target": 1.06,
+    "cover": {
+     "sclera": 1.0,
+     "iris": 1.0,
+     "lash": 0.9353
+    }
+   }
+  },
+  "0016": {
+   "rig": "baseboy",
+   "ok": true,
+   "cmo3": true,
+   "moc3": true,
+   "model3_json": true,
+   "textures": true,
+   "preview_non_blank": true,
+   "eye_dataset_cut": {
+    "scale": 1.1,
+    "target": 1.13,
+    "cover": {
+     "sclera": 1.0,
+     "iris": 0.9935,
+     "lash": 0.9404
+    }
+   }
+  },
+  "0017": {
+   "rig": "basegirl",
+   "ok": true,
+   "cmo3": true,
+   "moc3": true,
+   "model3_json": true,
+   "textures": true,
+   "preview_non_blank": true,
+   "eye_dataset_cut": {
+    "scale": 1.05,
+    "target": 1.08,
+    "cover": {
+     "sclera": 1.0,
+     "iris": 0.9796,
+     "lash": 0.9414
+    }
+   }
+  },
+  "0018": {
+   "rig": "basegirl",
+   "ok": true,
+   "cmo3": true,
+   "moc3": true,
+   "model3_json": true,
+   "textures": true,
+   "preview_non_blank": true,
+   "eye_dataset_cut": {
+    "scale": 1.02,
+    "target": 1.02,
+    "cover": {
+     "sclera": 1.0,
+     "iris": 1.0,
+     "lash": 0.9411
+    }
+   }
+  },
+  "0019": {
+   "rig": "baseboy",
+   "ok": true,
+   "cmo3": true,
+   "moc3": true,
+   "model3_json": true,
+   "textures": true,
+   "preview_non_blank": true,
+   "eye_dataset_cut": {
+    "scale": 1.09,
+    "target": 1.09,
+    "cover": {
+     "sclera": 1.0,
+     "iris": 1.0,
+     "lash": 0.9448
+    }
+   }
+  },
+  "0020": {
+   "rig": "baseboy",
+   "ok": true,
+   "cmo3": true,
+   "moc3": true,
+   "model3_json": true,
+   "textures": true,
+   "preview_non_blank": true,
+   "eye_dataset_cut": {
+    "scale": 0.97,
+    "target": 1.1,
+    "cover": {
+     "sclera": 1.0,
+     "iris": 0.9987,
+     "lash": 0.9363
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "BaseGirl.moc3",
+		"Textures": [
+			"BaseGirl.2048/texture_00.png",
+			"BaseGirl.2048/texture_01.png",
+			"BaseGirl.2048/texture_02.png"
+		],
+		"DisplayInfo": "BaseGirl.cdi3.json"
+	},
+	"Groups": [
+		{
+			"Target": "Parameter",
+			"Name": "EyeBlink",
+			"Ids": []
+		},
+		{
+			"Target": "Parameter",
+			"Name": "LipSync",
+			"Ids": []
+		}
+	]
+}

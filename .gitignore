@@ -1,0 +1,15 @@
+# token: không đưa lên GitHub (dùng .env.example làm mẫu)
+.env
+# môi trường Python, kết quả chạy, file nháp
+.venv/
+ket_qua/
+api_jobs/
+.pytest_cache/
+buoc3_ghep_model/work/
+buoc3_ghep_model/out_parts/
+__pycache__/
+*.pyc
+.DS_Store
+ketqua_3col/
+test_100_anh_chau_a
+new_task/tach_layer/ket_qua_new/

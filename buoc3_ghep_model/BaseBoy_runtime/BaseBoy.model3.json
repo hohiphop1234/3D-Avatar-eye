@@ -1,0 +1,23 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "BaseBoy.moc3",
+		"Textures": [
+			"BaseBoy.2048/texture_00.png",
+			"BaseBoy.2048/texture_01.png"
+		],
+		"DisplayInfo": "BaseBoy.cdi3.json"
+	},
+	"Groups": [
+		{
+			"Target": "Parameter",
+			"Name": "EyeBlink",
+			"Ids": []
+		},
+		{
+			"Target": "Parameter",
+			"Name": "LipSync",
+			"Ids": []
+		}
+	]
+}

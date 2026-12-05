@@ -1,0 +1,36 @@
+[project]
+name = "3d-avatar"
+version = "0.1.0"
+description = "Ảnh người thật -> Model Live2D (.cmo3 + .moc3) phong cách 3D Pixar (Phương án B)"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "torch>=2.4.0",
+    "torchvision",
+    "transformers>=4.46.0",
+    "mediapipe>=0.10.14",
+    "opencv-python>=4.8.0",
+    "numpy>=1.24.0,<2.0.0",
+    "pillow>=9.5.0",
+    "accelerate",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+torchvision = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[project.optional-dependencies]
+# Dành cho ai muốn chạy 100% offline cả Bước 1 (FLUX local) trên Mac chip Apple
+flux_local = [
+    "diffusers @ git+https://github.com/huggingface/diffusers.git@c943837899b16cbae2f619b8dd4f7bb6f07dd81a",
+    "peft",
+    "sentencepiece",
+    "protobuf",
+    "safetensors",
+    "huggingface_hub>=0.34",
+]
